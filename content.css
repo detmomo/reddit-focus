@@ -1,0 +1,14 @@
+shreddit-feed:not(.reddit-focus-visible),
+#left-sidebar:not(.reddit-focus-visible),
+#right-sidebar-contents:not(.reddit-focus-visible),
+#subreddit-right-rail__partial:not(.reddit-focus-visible) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+.reddit-focus-visible {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}

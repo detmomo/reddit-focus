@@ -1,0 +1,37 @@
+{
+  "name": "Reddit Focus",
+  "description": "Hide distracting elements on Reddit",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://www.reddit.com/*"
+  ],
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.reddit.com/*"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "options.html",
+    "default_title": "Reddit Focus"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "reddit-focus@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
